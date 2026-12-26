@@ -1,6 +1,6 @@
 # TongjiaIME-Models
 
-同家输入法（Tongjia IME）官方离线模型仓库，与 CNB（`NTZ-333/TongjiaIME-Models`）和 GitHub（`3threes/TongjiaIME-Models`）双端同步发布。
+同家输入法（Tongjia IME）官方离线模型仓库，与 CNB（`NTZ-333/TongjiaIME-Models`）和 GitHub（`3-threes/TongjiaIME-Models`）双端同步发布。
 
 ## 模型发布
 
